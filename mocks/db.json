@@ -1,0 +1,27 @@
+{
+    "artists": [
+        {
+            "id": "ART-1",
+            "name": "Romeo",
+            "genres": [
+                "pop",
+                "rock"
+            ],
+            "listeners": 1.12,
+            "country": "paris",
+            "totalFestivals": 31,
+            "status": "Activo"
+        },
+        {
+            "id": "ART-2",
+            "name": "CarolG",
+            "genres": [
+                "pop",
+                "rock"
+            ],
+            "country": "colombia",
+            "totalfestivals": 31,
+            "status": "Activo"
+        }
+    ]
+}
