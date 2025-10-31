@@ -27,6 +27,22 @@ export default function Artist() {
 
     }, []);
 
+    async function handleDelete(id: number): Promise<void> {
+        try {
+            const response = await fetch(`http://localhost:8080/artists/${id}`, {
+                method: 'DELETE',
+            });
+            if (response.ok) {
+                setArtists((prev: Artist[]) => prev.filter((artist: Artist) => artist.id !== id));
+                console.log(`Artista con ID ${id} eliminado`);
+            } else {
+                console.error("Error al eliminar el artista");
+            }
+        } catch (error) {
+            console.error("Error en la peticion:", error);
+        }
+    }
+
     return (
         <>
 
@@ -94,7 +110,14 @@ export default function Artist() {
                                     <td className="text-right">
 
                                         <a href="./admin-artista-editar.html" className="px-2 py-1 rounded border">Editar</a>
-                                        <button className="px-2 py-1 rounded border text-red-700">Eliminar</button>
+                                     <td className = "text-right">
+                                        <button 
+                                         className = "px-2 py-1 rounded border text-red-700"
+                                         onClick={() => handleDelete(artist.id)}
+                                         >
+                                            Eliminar
+                                         </button>
+                                        </td> 
                                     </td>
 
                                 </tr>

@@ -129,7 +129,7 @@ export default function NewArtist() {
         <Header/>        
         <main className="max-w-4xl mx-auto px-4 py-8">
             <Link
-                to="/list-artists"
+                to="/artists"
                 className="text-sm px-3 py-2 rounded-lg border"
             >
                 Volver

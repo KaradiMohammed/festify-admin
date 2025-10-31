@@ -10,6 +10,7 @@ export const router = createBrowserRouter([
   { path: "/artists", element: <Artist /> },
   { path: "/newArtists", element: <NuevoArtista /> },
   { path: "*", element: <PageNotFound /> },
+  { path: "/", element: <PageNotFound /> },
 
   
 ]);
